@@ -86,7 +86,6 @@ li:before{content:'◆';color:var(--gold);position:absolute;left:0;top:5px;font-
 #loot h2{font-size:clamp(25px,3vw,42px)}
 #loot p{max-width:570px;margin:12px auto}
 #loot small{display:block;margin-top:14px}
-footer{padding:24px 15px;text-align:center;color:#97a9bb;font-size:13px}
 .gold{display:block;position:relative;margin:0 auto;width:min(360px,100%);background:linear-gradient(#79512a,#392118 50%,#21171a 51%,#64401c);border:2px solid #ffc96a;padding:15px 10px;box-shadow:inset 0 0 0 3px #392412,inset 0 0 0 4px #bd8a46,0 0 24px #f8a22a66;font-weight:bold;font-size:21px;letter-spacing:1px;text-shadow:0 2px 3px #000;transition:.3s}
 .gold:hover{transform:translateY(-2px);box-shadow:0 0 34px #ffac4f99}
 .chest{position:relative;width:min(280px,70vw);aspect-ratio:1.35;margin:26px auto 10px;filter:drop-shadow(0 0 25px #ffa72b99);animation:float 3s ease-in-out infinite alternate}

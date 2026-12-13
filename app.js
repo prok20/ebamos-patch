@@ -5,7 +5,7 @@ for(const key of ['name','nick'])all('[data-'+key+']').forEach(el=>el.textConten
 for(const id of ['wish','message','from'])$('#'+id).textContent=cfg[id];
 const months=cfg.months;
 $('#period').textContent=months+' '+new Intl.PluralRules('ru').select(months).replace('one','месяц').replace('few','месяца').replace('many','месяцев')+' подписки';
-$('#bonus').innerText='+'+months*30+' дней обучения · +100 к пониманию игры\n−50% к автопилоту · Агенты в комплект не входят.';
+$('#bonus').innerText='+'+months*30+' дней обучения · +100 к пониманию игры\n−50% к автопилоту';
 const stats=[['♥','Счастье','+200%'],['✚','Здоровье','+9999 HP'],['ϟ','Энергия','+100%'],['◷','Свободное время','+50%'],['♣','Удача в игре и вне игры','×3'],['⛨','Сопротивление стрессу','+100%'],['✦','Харизма','Максимум']];
 $('#stats').innerHTML=stats.map(([icon,k,v])=>'<div class="row"><i>'+icon+'</i>'+k+'<strong>'+v+'</strong></div>').join('');
 const skins=all('.skins button');
