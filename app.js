@@ -84,3 +84,30 @@ function play(){
 $('#open').onclick=$('#again').onclick=play;
 $('#close').onclick=()=>dialog.close();
 dialog.onclose=()=>{clearTimeout(timer);stage.replaceChildren();if(bus)bus.gain.setTargetAtTime(0,ctx.currentTime,.025);$('#open').focus({preventScroll:true})};
+
+const danceModal=$('#dance-modal'),danceVideo=$('#dance-video'),danceToggle=$('#dance-toggle');
+function resumeDance(){
+ danceVideo.muted=true;
+ danceVideo.play().catch(()=>{
+  if(danceModal.open && danceVideo.paused) danceToggle.textContent='▶　Воспроизвести';
+ });
+}
+function showDance(){
+ if(dialog.open || danceModal.open)return;
+ danceModal.showModal();
+ danceVideo.currentTime=0;
+ resumeDance();
+}
+$('#dance').onclick=showDance;
+$('#dance-close').onclick=()=>danceModal.close();
+danceModal.onclick=e=>{if(e.target===danceModal)danceModal.close()};
+danceModal.onclose=()=>danceVideo.pause();
+danceVideo.onplay=()=>danceToggle.textContent='Ⅱ　Пауза';
+danceVideo.onpause=()=>danceToggle.textContent='▶　Продолжить';
+danceToggle.onclick=()=>danceVideo.paused?resumeDance():danceVideo.pause();
+document.addEventListener('keydown',e=>{
+ if(e.ctrlKey && !e.shiftKey && !e.altKey && !e.metaKey && (e.code==='Digit3'||e.key==='3') && !dialog.open){
+  e.preventDefault();
+  if(!e.repeat)showDance();
+ }
+});

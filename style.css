@@ -173,3 +173,20 @@ article{gap:12px;grid-template-columns:26% 1fr}article p{font-size:15px}h4{font-
  .prize p,.prize #bonus{margin:10px auto;font-size:14px}
  .prize em{margin:6px auto 14px;font-size:22px}
 }
+
+/* Champion emote */
+.emote{border-top:1px solid var(--line);margin-top:18px;padding-top:16px;font-size:16px}
+.emote-heading,.dance-bar{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.emote-heading{font:14px Georgia,serif;text-transform:uppercase;letter-spacing:1.2px;color:var(--gold)}
+.emote-heading kbd{font:bold 12px Arial;letter-spacing:.5px;padding:3px 8px;border:1px solid var(--line);border-radius:3px;background:#030d18}
+.emote p{margin:6px 0}
+#dance,#dance-toggle{color:var(--pink);font:bold 14px/1.35 Arial;min-height:40px}
+#dance:hover,#dance-toggle:hover{color:#fff3cb}
+#dance-modal{background:radial-gradient(ellipse,#431939cc,#020a16ee);overflow:auto;padding:8px}
+.dance-frame{margin:auto;padding:0 10px;background:#041222;border:1px solid var(--gold);box-shadow:0 0 42px #f256ac40,inset 0 0 0 4px #041222,inset 0 0 0 5px #8f6f43}
+.dance-bar{padding-left:10px;height:54px}
+#dance-title{font-size:clamp(15px,4vw,20px)}
+#dance-close{width:44px;height:44px;font:30px Georgia;color:var(--gold)}
+#dance-video{display:block;width:min(420px,84vw,calc(80vh - 106px));width:min(420px,84vw,calc(80dvh - 106px));margin:auto;aspect-ratio:4/5;object-fit:contain;background:#010911;border:1px solid var(--line)}
+#dance-toggle{display:block;margin:auto;min-height:50px}
+@media(min-width:851px){#changes .row{padding-block:10px}}

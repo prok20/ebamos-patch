@@ -12,7 +12,7 @@
 <meta property="og:image" content="https://prok20.github.io/ebamos-patch/art/preview.jpg?v=2">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="theme-color" content="#061322"><link rel="icon" href="art/gem.svg">
-<link rel="stylesheet" href="style.css?v=6"><script defer src="config.js?v=6"></script><script defer src="app.js?v=6"></script>
+<link rel="stylesheet" href="style.css?v=7"><script defer src="config.js?v=6"></script><script defer src="app.js?v=7"></script>
 </head>
 <body id="top">
 <header><nav>
@@ -42,6 +42,11 @@
 <button id="swap">Pool Party ⇄</button>
 <p><b>R · Cosmic Radiance</b> теперь защищает и от жизненных неприятностей.</p>
 <p>Откат после лузстрика <strong>−90%</strong>. Великолепие уже на максимуме.</p></div></article>
+<div class="emote">
+<div class="emote-heading"><b>Новая эмоция</b><kbd>Ctrl + 3</kbd></div>
+<p>Добавлен уникальный танец для <span data-nick></span>. Эффективность провокации противника <strong>+200%</strong>.</p>
+<button id="dance" aria-haspopup="dialog" aria-controls="dance-modal" aria-keyshortcuts="Control+3">▶　Воспроизвести эмоцию</button>
+</div>
 </section></div>
 <section id="duo"><div>
 <div class="tag">Изменения синергий</div>
@@ -75,4 +80,11 @@
 <p id="notice" role="status" hidden>Ссылка на подарок появится здесь, когда Прок её добавит.</p>
 <button id="again">↻　Открыть ещё раз</button>
 </div></div></dialog>
+<dialog id="dance-modal" aria-labelledby="dance-title">
+<div class="dance-frame">
+<div class="dance-bar"><h2 id="dance-title">Танец <span data-nick></span></h2><button id="dance-close" aria-label="Закрыть танец" autofocus>×</button></div>
+<video id="dance-video" src="art/dancing.mp4" preload="none" muted loop playsinline aria-label="Лёша танцует в праздничном колпаке"></video>
+<button id="dance-toggle">Ⅱ　Пауза</button>
+</div>
+</dialog>
 </body></html>
