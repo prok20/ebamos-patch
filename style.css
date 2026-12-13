@@ -72,7 +72,7 @@ h4 small{font-size:18px;text-transform:none;color:#eee}
 .skins button:after{display:block;content:'';width:10px;height:10px;transform:rotate(45deg);border:1px solid var(--gold)}
 .skins [aria-pressed=true]:after{background:var(--pink);box-shadow:0 0 10px #f796db}
 #swap,#duo em{color:var(--pink);font:italic 18px Georgia}
-#duo{margin:20px 0;padding:36px 4%;background:linear-gradient(90deg,transparent 41%,#071426f7 62%,#061424),url(art/duo.webp) left center/74% auto no-repeat,#061424}
+#duo{margin:20px 0;padding:36px 4%;background:linear-gradient(90deg,transparent 41%,#071426f7 62%,#061424),url(art/duo.webp?v=3) left center/74% auto no-repeat,#061424}
 #duo>div{margin-left:58%}
 #duo h2{font-size:clamp(29px,3.08vw,44px);margin-top:8px}
 #duo em{font-size:32px}
@@ -82,7 +82,7 @@ li:before{content:'◆';color:var(--gold);position:absolute;left:0;top:5px;font-
 .fixes section:first-child li:before{content:'✓';color:#8fef97;top:0;font-size:17px}
 #scan,#again{font-size:13px;margin-top:18px}
 #result{color:var(--pink);margin:6px 0 0}
-#loot{text-align:center;padding:52px 5% 38px;margin-top:28px;border-block:1px solid var(--line);background:linear-gradient(#020d1c 0%,#051226a8 47%,#04101ee0),url(art/duo.webp) right 66%/cover}
+#loot{text-align:center;padding:52px 5% 38px;margin-top:28px;border-block:1px solid var(--line);background:linear-gradient(#020d1c 0%,#051226a8 47%,#04101ee0),url(art/duo.webp?v=3) right 66%/cover}
 #loot h2{font-size:clamp(25px,3vw,42px)}
 #loot p{max-width:570px;margin:12px auto}
 #loot small{display:block;margin-top:14px}
@@ -134,7 +134,7 @@ nav{height:61px}.brand{border:0;font-size:20px}.account img{width:40px}.account:
 .hero{background:linear-gradient(0deg,#051323 0%,transparent 38%) top/100% 50vw no-repeat,url(art/hero.webp?v=2) center top/100% auto no-repeat,#051323;padding:40vw 0 32px}
 .hero p{max-width:none;margin-top:16px}
 h1{font-size:9.6vw;margin-top:10px}
-#duo{padding:62vw 6% 24px;background:linear-gradient(0deg,#061424,transparent 33%) top/100% 70vw no-repeat,url(art/duo.webp) left top/139% auto no-repeat,#061424}
+#duo{padding:62vw 6% 24px;background:linear-gradient(0deg,#061424,transparent 33%) top/100% 70vw no-repeat,url(art/duo.webp?v=3) left top/139% auto no-repeat,#061424}
 #duo>div{margin:0}.tag{font-size:12px}
 }
 @media(max-width:550px){

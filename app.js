@@ -13,7 +13,7 @@ let current=0;
 function selectSkin(n){
  current=n;
  skins.forEach((b,i)=>b.setAttribute('aria-pressed',String(i===n)));
- $('#skin').src=n?'art/pink.webp':'art/pool.webp';
+ $('#skin').src=n?'art/pink.webp?v=3':'art/pool.webp';
  $('#skin').alt=skins[n].ariaLabel||skins[n].getAttribute('aria-label');
  $('#swap').textContent=$('#skin').alt+' ⇄';
 }
