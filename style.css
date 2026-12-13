@@ -36,7 +36,7 @@ nav{height:74px;gap:clamp(16px,3vw,44px);font:bold 14px Georgia,serif;text-trans
   z-index:-1;
   background:linear-gradient(90deg,#061424,rgba(6,20,36,.86) 16%,transparent 34%),
              linear-gradient(0deg,#06142499,transparent 25%),
-             url(art/hero.webp) 28% top/cover no-repeat;
+             url(art/hero.webp?v=2) 28% top/cover no-repeat;
 }
 .hero .wrap{width:93%}
 }
@@ -131,7 +131,7 @@ nav{font-size:12px;gap:18px}.row{font-size:15px}.row strong{font-size:14px}
  .hero p{font-size:17px}
 nav a:not(.brand){display:none}
 nav{height:61px}.brand{border:0;font-size:20px}.account img{width:40px}.account:before{left:27px}
-.hero{background:linear-gradient(0deg,#051323 0%,transparent 38%) top/100% 50vw no-repeat,url(art/hero.webp) center top/100% auto no-repeat,#051323;padding:40vw 0 32px}
+.hero{background:linear-gradient(0deg,#051323 0%,transparent 38%) top/100% 50vw no-repeat,url(art/hero.webp?v=2) center top/100% auto no-repeat,#051323;padding:40vw 0 32px}
 .hero p{max-width:none;margin-top:16px}
 h1{font-size:9.6vw;margin-top:10px}
 #duo{padding:62vw 6% 24px;background:linear-gradient(0deg,#061424,transparent 33%) top/100% 70vw no-repeat,url(art/duo.webp) left top/139% auto no-repeat,#061424}
