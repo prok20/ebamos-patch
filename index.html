@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Patch ebamos · Birthday Edition</title>
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<meta property="og:type" content="website">
+<meta property="og:title" content="PATCH EBAMOS • Birthday Edition">
+<meta property="og:description" content="EUW · Персональный патч для ebamos. Нерфы не предусмотрены.">
+<meta property="og:url" content="https://prok20.github.io/ebamos-patch/">
+<meta property="og:image" content="https://prok20.github.io/ebamos-patch/art/preview.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="theme-color" content="#061322"><link rel="icon" href="art/gem.svg">
+<link rel="stylesheet" href="style.css"><script defer src="config.js"></script><script defer src="app.js"></script>
+</head>
+<body id="top">
+<header><nav>
+<a href="#top" class="brand">LEAGUE<small> of</small><br>LEGENDS</a>
+<a href="#top" class="active">Обновление</a><a href="#changes">Патчноуты</a><a href="#duo">Дуо</a><a href="#loot">Награда</a>
+<button class="sound" aria-label="Звук"></button>
+<div class="account"><img src="art/pool.webp" alt=""><div><b data-nick></b><small>EUW</small></div></div>
+</nav></header>
+<main>
+<section class="hero">
+<div class="wrap"><div class="tag">EUW · Exclusive Player Update</div>
+<h1>PATCH <span data-nick></span></h1><em>Birthday Edition</em>
+<p>Команда разработчиков подготовила персональное обновление для игрока <b data-nick></b>. В этом патче мы сосредоточились на улучшении качества жизни, повышении уровня счастья и долгосрочном скейлинге. <strong>Нерфы не предусмотрены.</strong></p>
+</div></section>
+<div class="wrap">
+<div class="grid" id="changes">
+<section><h2><i>⚒︎</i> Общие изменения</h2>
+<p class="wish"><b data-name></b>, с днём рождения! <span id="wish"></span></p>
+<h3>Основные баффы</h3><div id="stats"></div>
+</section>
+<section><h2><i>♜</i> Изменения чемпионов</h2>
+<article><img src="art/akshan.webp" alt="Алёша в образе Акшана"><div><h4>Акшан <small>· <span data-nick></span> Edition</small></h4>
+<p><b>E · Heroic Swing</b> — мобильность по жизни <strong>+25%</strong>. Радиус возможностей теперь без ограничений.</p>
+<p><b>W · Going Rogue</b> — отменённые планы воскресают в ближайшие выходные.</p></div></article>
+<article><div><img id="skin" src="art/pool.webp" alt="Pool Party Taric"><div class="skins"><button aria-label="Pool Party" aria-pressed="true"></button><button aria-label="Armor of the Fifth Age" aria-pressed="false"></button></div></div>
+<div><h4>Тарик <small>· <span data-nick></span> Edition</small></h4>
+<button id="swap">Pool Party ⇄</button>
+<p><b>R · Cosmic Radiance</b> теперь защищает и от жизненных неприятностей.</p>
+<p>Откат после лузстрика <strong>−90%</strong>. Великолепие уже на максимуме.</p></div></article>
+</section></div>
+<section id="duo"><div>
+<div class="tag">Изменения синергий</div>
+<h2>Veigar + Taric</h2><em>The Pink Botlane</em>
+<p>После многочисленных матчей разработчики пришли к выводу, что эта синергия слишком великолепна для нерфа.</p>
+<ul><li>Стаки дружбы копятся бесконечно.</li><li>Бонус за игру вдвоём удвоен. За два розовых скина — ещё и моральное превосходство.</li><li>Действие дуо продлено <strong>бессрочно</strong>.</li></ul>
+</div></section>
+<div class="grid fixes">
+<section><h2><i>✓</i> Исправления ошибок</h2><ul><li>С каждым новым уровнем свободного времени почему-то становилось меньше. Вернули всё, что накопилось.</li><li>Отпуск больше не заканчивается через две минуты после начала.</li><li>Фраза «последняя катка» теперь иногда работает.</li></ul></section>
+<section><h2><i>⚠︎</i> Известные проблемы</h2><ul><li>Матчмейкинг всё ещё подбирает агентов в союзную команду.</li><li>До третьей минуты некоторые агенты успешно маскируются под обычных игроков.</li></ul><button id="scan">◇ Проверить команду</button><p id="result" role="status"></p></section>
+</div></div>
+<section id="loot">
+<h2>Эксклюзивная награда</h2>
+<p>В честь выхода праздничного обновления игроку <b data-nick></b> начислен один эксклюзивный сундук.<br>Содержимое засекречено.</p>
+<div class="chest"><div class="lid"></div><div class="base"></div><div class="lock"></div></div>
+<button class="gold" id="open">Открыть сундук　›</button>
+<small>Вероятность выпадения легендарной награды — 100%</small>
+</section></main>
+<footer>Неофициальный праздничный фан-проект. Не связан с Riot Games.</footer>
+<dialog aria-label="Эксклюзивная награда">
+<div class="tools"><button class="sound" aria-label="Звук"></button><button id="close" aria-label="Закрыть">×</button></div>
+<div class="stage"><div class="rays"></div></div>
+<div class="reward" hidden>
+<div class="tag">Legendary Reward</div><h2>WeTeachLeague</h2>
+<h3 id="period"></h3>
+<p id="bonus"></p>
+<p><span data-name></span>, с днём рождения! <span id="message"></span></p>
+<em id="from"></em>
+<a class="gold" id="claim" target="_blank" rel="noopener noreferrer">Забрать награду</a>
+<p id="notice" role="status" hidden>Ссылка на подарок появится здесь, когда Саша её добавит.</p>
+<button id="again">↻　Открыть ещё раз</button>
+</div></dialog>
+</body></html>
